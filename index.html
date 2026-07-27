@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>EcoCity: Guardianes del Humedal</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- PANTALLA DE INICIO -->
+    <div id="pantalla-inicio">
+        <h1>EcoCity<br>Guardianes del Humedal</h1>
+        <p class="creditos">
+            Una producción de las y los estudiantes de los cursos 1101 y 1001 del Colegio Garcés Navas,<br>
+            en el marco de la estrategia de Comunicación Pública de la Ciencia<br>
+            de la Secretaría de Educación de Bogotá y la Universidad EAFIT.
+        </p>
+        <p class="instrucciones">
+            🎯 Construye tu ciudad cuidando el equilibrio de la naturaleza.<br>
+            ⚠️ Si contaminas o destruyes el humedal, pierdes.<br>
+            💡 Resuelve acertijos para ganar dinero extra.
+        </p>
+        <button id="btn-jugar">INICIAR JUEGO</button>
+    </div>
+
+    <!-- PANTALLA DE JUEGO -->
+    <div id="pantalla-juego" class="oculto">
+        <!-- Panel izquierdo: Construcciones -->
+        <div class="panel-lado">
+            <h3>CONSTRUIR</h3>
+            <button class="btn-construir" data-tipo="casa" data-costo="800">Casa<br>$800</button>
+            <button class="btn-construir" data-tipo="fabrica" data-costo="3000">Fábrica<br>$3.000</button>
+            <button class="btn-construir" data-tipo="parque" data-costo="500">Zona Verde<br>$500</button>
+            <button class="btn-construir" data-tipo="calle" data-costo="300">Calle<br>$300</button>
+        </div>
+
+        <!-- Mapa -->
+        <div id="mapa">
+            <img src="mapa.png" alt="Mapa" class="fondo-mapa">
+            <img src="embalse.png" alt="Humedal" class="humedal">
+        </div>
+
+        <!-- Panel derecho: Indicadores -->
+        <div class="panel-lado">
+            <h3>ESTADO</h3>
+            <p>💰 Dinero: <span id="dinero">5000</span></p>
+            <p>🌬️ Aire: <span id="aire">100</span>%</p>
+            <p>💧 Agua: <span id="agua">100</span>%</p>
+            <p>🌿 Biodiversidad: <span id="bio">100</span>%</p>
+            <p>🐝 Polinizadores: <span id="poli">100</span>%</p>
+            <p>🌊 Humedal: <span id="humedal">100</span>%</p>
+        </div>
+    </div>
+
+    <script src="logica.js"></script>
+</body>
+</html>
